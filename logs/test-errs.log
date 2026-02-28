@@ -1,0 +1,46 @@
+-- UNFINISHED DEFINITION - C:\Uni\An III\Semester I\Functional Programming\Lab\Elm Project\Elm-Project\src\View\Posts.elm
+
+I got stuck while parsing the `postTable` definition:
+
+30| postTable : PostsConfig -> Time.Posix -> List Post -> Html Msg
+31| postTable _ _ _ =
+                     ^
+I was expecting to see an expression next. What is it equal to?
+
+Here is a valid definition (with a type annotation) for reference:
+
+    greet : String -> String
+    greet name =
+      "Hello " ++ name ++ "!"
+
+The top line (called a "type annotation") is optional. You can leave it off if
+you want. As you get more comfortable with Elm and as your project grows, it
+becomes more and more valuable to add them though! They work great as
+compiler-verified documentation, and they often improve error messages!
+
+                                                               View.Posts  ↑    
+====o======================================================================o====
+    ↓  Model.PostsConfig
+
+
+-- UNFINISHED DEFINITION - C:\Uni\An III\Semester I\Functional Programming\Lab\Elm Project\Elm-Project\src\Model\PostsConfig.elm
+
+I got stuck while parsing the `filterPosts` definition:
+
+120| filterPosts : PostsConfig -> List Post -> List Post
+121| filterPosts _ _ =
+                      ^
+I was expecting to see an expression next. What is it equal to?
+
+Here is a valid definition (with a type annotation) for reference:
+
+    greet : String -> String
+    greet name =
+      "Hello " ++ name ++ "!"
+
+The top line (called a "type annotation") is optional. You can leave it off if
+you want. As you get more comfortable with Elm and as your project grows, it
+becomes more and more valuable to add them though! They work great as
+compiler-verified documentation, and they often improve error messages!
+
+`elm make` failed with exit code 1.
